@@ -13,4 +13,6 @@ My role includes product direction, requirements definition, acceptance criteria
 
 Start with the [project overview](https://github.com/adamo-sys/coin-analyzer/blob/main/PORTFOLIO.md), then see the [architecture](https://github.com/adamo-sys/coin-analyzer/blob/main/ARCHITECTURE.md) and [testing approach](https://github.com/adamo-sys/coin-analyzer/blob/main/TESTING.md).
 
+## [AI Evaluation & Agent Reliability — Case Study](https://github.com/adamo-sys/ai-evaluation-case-study)
+
 Open to AI operations, governance and evaluation roles.
