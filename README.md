@@ -19,6 +19,6 @@ Open to AI operations, governance and evaluation roles.
 
 ## AI Credentials
 
-- [Evaluate AI Applications — OpenAI Academy](https://oaiacademy.credential.net/2776c77c-0610-41fb-a364-155bbdb07cdc#acc.QNWYgRIf) — December 2026
-- [Design and Build Agentic Systems — OpenAI Academy](https://oaiacademy.credential.net/9dcf6ee5-0a0a-4c0b-b773-f7fa5335a2f5#acc.oZLj9pnr) — December 2026
+- [Evaluate AI Applications — OpenAI Academy](https://oaiacademy.credential.net/9dcf6ee5-0a0a-4c0b-b773-f7fa5335a2f5#acc.oZLj9pnr) — December 2026
+- [Design and Build Agentic Systems — OpenAI Academy](https://oaiacademy.credential.net/2776c77c-0610-41fb-a364-155bbdb07cdc#acc.QNWYgRIf) — December 2026
 - [Future of AI — BlueDot Impact](https://bluedot.org/certification?id=recaW8guxqPsO6Iit) — July 18, 2026
