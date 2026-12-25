@@ -15,10 +15,13 @@ Start with the [project overview](https://github.com/adamo-sys/coin-analyzer/blo
 
 ## [AI Evaluation & Agent Reliability — Case Study](https://github.com/adamo-sys/ai-evaluation-case-study)
 
+Guided evaluation, agent reliability and retrieval-augmented generation (RAG) lab results, including reference-answer reconciliation.
+
 Open to AI operations, governance and evaluation roles.
 
 ## AI Credentials
 
 - [Evaluate AI Applications — OpenAI Academy](https://oaiacademy.credential.net/9dcf6ee5-0a0a-4c0b-b773-f7fa5335a2f5#acc.oZLj9pnr) — December 2026
 - [Design and Build Agentic Systems — OpenAI Academy](https://oaiacademy.credential.net/2776c77c-0610-41fb-a364-155bbdb07cdc#acc.QNWYgRIf) — December 2026
+- [Build with Retrieval-Augmented Generation — OpenAI Academy](https://oaiacademy.credential.net/25eb7b2e-7607-4fc4-9bd4-4dc8d3dc9fbf) — December 24, 2026
 - [Future of AI — BlueDot Impact](https://bluedot.org/certification?id=recaW8guxqPsO6Iit) — July 18, 2026
